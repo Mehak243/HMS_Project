@@ -1,0 +1,128 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #fff;
+    color: #333;
+}
+
+header {
+    background-color: #b30000;
+    color: white;
+    padding: 15px;
+    text-align: left;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    box-sizing: border-box;
+}
+
+header img {
+    height: 50px;
+    width: 50px;
+    margin-right: 10px;
+    border-radius: 50%;
+}
+
+header h1 {
+    display: inline;
+    font-size: 24px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 15px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+.container {
+    width: 85%;
+    margin: 30px auto;
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0px 0px 10px #ccc;
+    box-sizing: border-box;
+}
+
+button, input[type=submit], a.card {
+    background-color: #b30000;
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 4px;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+button:hover, input[type=submit]:hover {
+    background-color: #e60000;
+}
+
+a.blue-btn,
+a.red-btn,
+a.green-btn {
+    display: inline-block;
+    padding: 6px 12px;
+    margin: 2px;
+    text-decoration: none;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+a.blue-btn {
+    background-color: #007BFF;
+}
+
+a.blue-btn:hover {
+    background-color: #0056b3;
+}
+
+a.red-btn {
+    background-color: #dc3545;
+}
+
+a.red-btn:hover {
+    background-color: #a71d2a;
+}
+
+a.green-btn {
+    background-color: #45a369;
+}
+
+a.green-btn:hover {
+    background-color: #3e7b52;
+}
+
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 12px;
+}
+
+th, td {
+    padding: 8px;
+    border: 1px solid #ccc;
+    text-align: left;
+}
+
+th {
+    background-color: #b30000;
+    color: white;
+}
+
+.message {
+    color: green;
+    font-weight: bold;
+}
+
+
